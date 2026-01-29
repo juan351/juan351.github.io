@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional — Marketing digital con soporte técnico y desarrollo backend">
+    <meta name="robots" content="index, follow">
+    <title>Portfolio — Marketing Digital & Desarrollo Backend</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="nav-container">
+            <a href="#inicio" class="nav-logo">Juan Pablo Montivero</a>
+            <ul class="nav-links">
+                <li><a href="#marketing">Marketing Digital</a></li>
+                <li><a href="#plataformas">Plataformas Web</a></li>
+                <li><a href="#herramientas">Herramientas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="container">
+                <span class="hero-badge">Disponible para proyectos</span>
+                <h1 class="hero-name">Juan Pablo Montivero</h1>
+                <p class="hero-role">Marketing Digital · Desarrollo Backend · Sistemas Web</p>
+                
+                <div class="hero-intro">
+                    <p>Soy profesional en marketing digital con formación en desarrollo backend y sistemas web. Trabajo en la intersección entre estrategia de adquisición, SEO, analítica y construcción técnica de plataformas, con foco en resolver problemas de visibilidad, conversión y operación digital.</p>
+
+                    <p>A diferencia de perfiles puramente creativos o puramente técnicos, mi trabajo se apoya en entender cómo funcionan los sistemas por detrás del marketing: desde la arquitectura de un sitio o una API, hasta la medición, el tracking y la automatización. Esto me permite diseñar soluciones que no dependen de herramientas aisladas, sino de criterios técnicos sostenibles en el tiempo.</p>
+
+                    <p>He participado en proyectos de marketing digital integral —incluyendo SEO, Google Ads, Meta Ads, Google Shopping y marketing de contenidos— y también en el desarrollo de plataformas web, APIs y backends construidos con Java/SpringBoot, Python/Flask y React/TypeScript. En varios casos, ambas dimensiones estuvieron integradas dentro del mismo proyecto.</p>
+
+                    <p>Me interesa especialmente trabajar en contextos donde:</p>
+                    <ul>
+                        <li>el marketing requiere soporte técnico real,</li>
+                        <li>los datos y la medición son centrales,</li>
+                        <li>las decisiones de stack y arquitectura impactan directamente en los resultados de negocio.</li>
+                    </ul>
+
+                    <p>En este portfolio presento una selección de casos representativos, organizados por tipo de problema resuelto: proyectos de marketing con base técnica, plataformas web en producción y desarrollo de herramientas técnicas.</p>
+
+                    <p>Además de desarrollo y marketing, cuento con experiencia operativa en administración de servidores, implementación de herramientas de analítica y automatización (Matomo, Mautic), configuración de servidores de correo y mantenimiento de entornos web, lo que me permite acompañar proyectos más allá de la fase inicial.</p>
+
+                    <p>Este sitio no busca mostrar todo lo que hice, sino lo que mejor representa cómo trabajo y qué tipo de problemas puedo abordar.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="marketing" class="bloque">
+            <div class="container">
+                <header class="bloque-header">
+                    <span class="bloque-label">Marketing digital</span>
+                    <h2 class="bloque-title">Marketing digital con soporte técnico</h2>
+                </header>
+
+                <div class="bloque-intro">
+                    <p>En estos proyectos, el marketing se abordó como un sistema apoyado en decisiones técnicas, integración de plataformas y criterios de sostenibilidad. El foco estuvo en resolver problemas de visibilidad, comercialización y gestión de contenidos mediante soluciones que combinaran desarrollo web, arquitectura de sistemas y estrategia digital.</p>
+                </div>
+
+                <!-- CASO 1: Feria de Artesanos -->
+                <article class="caso">
+                    <header class="caso-header">
+                        <h3 class="caso-title">Feria de Artesanos</h3>
+                        <p class="caso-subtitle">Ecosistema digital para asistencia y comercialización de artesanías durante la pandemia</p>
+                    </header>
+
+                    <img src="https://media.licdn.com/dms/image/v2/D4D2DAQGGUgPFkaPqVg/profile-treasury-image-shrink_800_800/B4DZpRQopNIAAY-/0/1762299907482?e=1770249600&v=beta&t=pmo27I9bW5S72cJW5WIZqzwcgXlGtHTXaAyT4-UwJKI" alt="Captura de pantalla del sitio Feria de Artesanos" class="caso-imagen">
+
+                    <div class="caso-descripcion">
+                        <p>Feria de Artesanos fue un proyecto creado con el objetivo de brindar asistencia a artesanos durante el contexto de la pandemia, cuando los canales presenciales de venta se vieron fuertemente restringidos. El desafío principal fue ofrecer, en un plazo razonable, una infraestructura digital que permitiera visibilizar productos, centralizar catálogos y habilitar canales de comercialización online.</p>
+
+                        <p>El proyecto se concibió desde el inicio como un ecosistema digital, de modo de permitir la integración progresiva de distintos actores, fuentes de catálogo y estrategias de adquisición.</p>
+                    </div>
+
+                    <div class="caso-detalle">
+                        <div class="caso-bloque">
+                            <h4>Problema abordado</h4>
+                            <p>La pérdida o reducción drástica de los canales tradicionales de venta para artesanos, sumada a la falta de infraestructura digital propia para sostener la comercialización, la difusión de productos y el contacto con potenciales compradores.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Solución implementada</h4>
+                            <p>Se diseñó e implementó una arquitectura distribuida compuesta por:</p>
+                            <ul>
+                                <li>Un frontend principal desarrollado en React con TypeScript, orientado a la navegación pública y a la presentación de productos.</li>
+                                <li>Un backend en Java con Spring Boot, encargado de la lógica de negocio y la integración entre sistemas.</li>
+                                <li>Un sistema de catálogos basado en PrestaShop, preparado para gestionar productos y sincronizar información desde distintas fuentes.</li>
+                                <li>Un blog y sistema de contenidos implementado en WordPress, utilizado como eje para marketing de contenidos y posicionamiento en buscadores.</li>
+                            </ul>
+                            <p>Sobre esta base técnica se implementó una estrategia de marketing digital integral, que incluyó:</p>
+                            <ul>
+                                <li>Configuración y gestión de campañas en Google Ads y Meta Ads.</li>
+                                <li>Integración con Google Merchant Center, habilitando la presencia de productos en Google Shopping.</li>
+                                <li>Vinculación de la tienda con páginas de Facebook e Instagram, facilitando estrategias de social commerce.</li>
+                                <li>Redacción y publicación de contenidos orientados a SEO y tráfico orgánico.</li>
+                            </ul>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Rol desempeñado</h4>
+                            <p>Participación en el diseño de la arquitectura técnica del ecosistema, en las tareas de desarrollo y en la implementación de la estrategia de marketing digital, incluyendo integración de plataformas, configuración de herramientas publicitarias y definición de flujos entre catálogo, contenidos y campañas.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Stack principal</h4>
+                            <p class="stack-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">PrestaShop</span>
+                                <span class="tag">WordPress</span>
+                                <span class="tag">Google Ads</span>
+                                <span class="tag">Meta Ads</span>
+                                <span class="tag">Google Merchant Center</span>
+                            </p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Sitios del proyecto</h4>
+                            <ul class="enlaces-proyecto">
+                                <li><a href="https://feriadeartesanos.com" target="_blank" rel="noopener noreferrer">feriadeartesanos.com</a></li>
+                                <li><a href="https://info.feriadeartesanos.com" target="_blank" rel="noopener noreferrer">info.feriadeartesanos.com</a></li>
+                                <li><a href="https://catalogos.feriadeartesanos.com" target="_blank" rel="noopener noreferrer">catalogos.feriadeartesanos.com</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CASO 2: Catolicismo Digital -->
+                <article class="caso">
+                    <header class="caso-header">
+                        <h3 class="caso-title">Catolicismo Digital – Reunidos en Su Nombre</h3>
+                        <p class="caso-subtitle">Blog de contenidos explicativos y posicionamiento orgánico</p>
+                    </header>
+                    <img src="https://media.licdn.com/dms/image/v2/D4D2DAQGfczNeyDSSEg/profile-treasury-image-shrink_800_800/B4DZpRXOGPGsAY-/0/1762301633823?e=1770253200&v=beta&t=Pl_RB7z_yJNghJhvbI3ztu3MjVoV7d2hTww2IdPA8xI" alt="Logotipo de Catolicismo Digital" class="caso-imagen">
+                    <div class="caso-descripcion">
+                        <p>Catolicismo Digital fue un proyecto concebido como blog de contenidos explicativos, orientado a la publicación de material claro y fundamentado sobre los principios, la historia y el contexto de la fe católica. El objetivo principal fue construir un espacio de consulta accesible, con énfasis en la calidad del contenido y en su correcta indexación y distribución en buscadores.</p>
+
+                        <p>Desde el inicio, el proyecto priorizó la rapidez de salida a producción y la sostenibilidad editorial, por lo que se optó por WordPress como CMS. Esta decisión permitió concentrar los esfuerzos en la producción de contenidos y en la estructura del sitio, más que en el desarrollo técnico a medida.</p>
+                    </div>
+
+                    <div class="caso-detalle">
+                        <div class="caso-bloque">
+                            <h4>Problema abordado</h4>
+                            <p>La escasez de contenidos explicativos de calidad, bien estructurados y orientados a resolver dudas concretas, dentro de un ecosistema digital donde predomina material fragmentario, superficial o poco contextualizado.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Solución implementada</h4>
+                            <p>Se diseñó un sitio basado en WordPress, optimizado para publicación regular y crecimiento orgánico, con foco en:</p>
+                            <ul>
+                                <li>Estructura clara de categorías y jerarquías de contenido.</li>
+                                <li>Buenas prácticas de SEO on-page.</li>
+                                <li>Lectura cómoda y priorización del texto por sobre el diseño ornamental.</li>
+                            </ul>
+                            <p>El trabajo se concentró principalmente en la producción y edición de contenidos, con especial atención a una sección dedicada al contexto histórico, donde se desarrollaron artículos explicativos que acompañan y enriquecen la comprensión de temas doctrinales y bíblicos.</p>
+                            <p>Durante su primer año de funcionamiento, el sitio alcanzó un promedio aproximado de 6.000 visitas mensuales, impulsadas principalmente por tráfico orgánico. El proyecto se encuentra actualmente descontinuado.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Rol desempeñado</h4>
+                            <p>Definición del enfoque editorial del proyecto, selección del CMS, estructuración del sitio y producción de contenidos para el blog, con énfasis en artículos de contexto histórico orientados a lectura prolongada y posicionamiento orgánico.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Stack principal</h4>
+                            <p class="stack-tags">
+                                <span class="tag">WordPress</span>
+                                <span class="tag">SEO on-page</span>
+                                <span class="tag">Marketing de contenidos</span>
+                                <span class="tag">Redacción y edición de textos</span>
+                            </p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Sitio del proyecto</h4>
+                            <ul class="enlaces-proyecto">
+                                <li><a href="https://catolicismodigital.com" target="_blank" rel="noopener noreferrer">catolicismodigital.com</a></li>
+                                <li><a href="https://catolicismodigital.com/contextos" target="_blank" rel="noopener noreferrer">catolicismodigital.com/contextos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section id="plataformas" class="bloque bloque-alt">
+            <div class="container">
+                <header class="bloque-header">
+                    <span class="bloque-label">Web</span>
+                    <h2 class="bloque-title">Plataformas y sistemas web</h2>
+                </header>
+
+                <div class="bloque-intro">
+                    <p>En estos proyectos, el foco estuvo puesto en el diseño y desarrollo de plataformas web orientadas a resolver necesidades operativas concretas. Se trata de sistemas pensados para sostener flujos reales de usuarios, perfiles diferenciados y reglas de negocio específicas, independientemente de que luego se implementen o no estrategias de marketing digital.</p>
+                </div>
+
+                <!-- CASO: Profesionales de Apoyo -->
+                <article class="caso">
+                    <header class="caso-header">
+                        <h3 class="caso-title">Profesionales de Apoyo – Encontrá ATs y APNDs</h3>
+                        <p class="caso-subtitle">Plataforma web para publicación de perfiles y ofertas laborales</p>
+                    </header>
+                    <img src="https://media.licdn.com/dms/image/v2/D4D2DAQHG-Vd7uPWX8w/profile-treasury-image-shrink_800_800/B4DZpRSJiaH4AY-/0/1762300304151?e=1770253200&v=beta&t=cujDCImrh64FsLaouvDgzg2x6YyXIVndFXG2epCD7j4" alt="Captura de pantalla del sitio Profesionales de Apoyo" class="caso-imagen">
+
+                    <div class="caso-descripcion">
+                        <p>Profesionales de Apoyo es una plataforma web desarrollada para Acompañantes Terapéuticos Argentina, una comunidad organizada originalmente como grupo de Facebook. El proyecto surgió ante la necesidad de desacoplar las búsquedas laborales y la publicación de servicios del flujo general del grupo, reservando ese espacio para contenidos vinculados a la práctica profesional.</p>
+
+                        <p>El objetivo fue construir un entorno específico donde profesionales y organizaciones pudieran buscar perfiles, publicar avisos y gestionar interacciones, sin depender de las limitaciones propias de una red social.</p>
+                    </div>
+
+                    <div class="caso-detalle">
+                        <div class="caso-bloque">
+                            <h4>Problema abordado</h4>
+                            <p>El uso del grupo de Facebook como canal único para búsquedas laborales y publicación de servicios generaba ruido, pérdida de información y dificultaba la gestión de avisos y perfiles profesionales. No existía un espacio estructurado para centralizar estas demandas.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Solución implementada</h4>
+                            <p>Se diseñó y desarrolló una plataforma web con las siguientes características:</p>
+                            <ul>
+                                <li>Gestión de múltiples perfiles profesionales, con información estructurada y diferenciada.</li>
+                                <li>Sistema de publicación de avisos clasificados vinculados a servicios y ofertas laborales.</li>
+                                <li>Módulo de gestión de contrataciones orientado a empresas y organizaciones del sector.</li>
+                                <li>Funcionalidades exclusivas para usuarios premium, incluyendo un sistema interno de evaluación de empleadores.</li>
+                            </ul>
+                            <p>La arquitectura del sistema se apoyó en:</p>
+                            <ul>
+                                <li>Backend desarrollado en Java con Spring Boot, encargado de la lógica de negocio y la persistencia de datos.</li>
+                                <li>Gestión de identidad y control de accesos mediante Keycloak como IAM.</li>
+                                <li>Frontend construido en React con TypeScript, orientado a una experiencia de usuario clara y funcional.</li>
+                            </ul>
+                            <p>El proyecto se concentró exclusivamente en la construcción de la plataforma, sin implementación de estrategias de marketing, adquisición de usuarios o campañas de difusión.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Rol desempeñado</h4>
+                            <p>Participación en el diseño funcional del sistema y en el desarrollo de la plataforma, incluyendo definición de flujos de usuarios, implementación del backend, integración del sistema de autenticación y coordinación con el frontend.</p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Stack principal</h4>
+                            <p class="stack-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Boot</span>
+                                <span class="tag">Keycloak</span>
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Diseño de sistemas web</span>
+                            </p>
+                        </div>
+                        <div class="caso-bloque">
+                            <h4>Sitio del proyecto</h4>
+                            <ul class="enlaces-proyecto">
+                                <li><a href="https://profesionalesdeapoyo.com.ar" target="_blank" rel="noopener noreferrer">profesionalesdeapoyo.com.ar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section id="herramientas" class="bloque">
+            <div class="container">
+                <header class="bloque-header">
+                    <span class="bloque-label">Herramientas</span>
+                    <h2 class="bloque-title">Herramientas técnicas y soluciones operativas</h2>
+                </header>
+
+                <div class="bloque-intro">
+                    <p>Este bloque reúne proyectos personales, desarrollos experimentales y soluciones técnicas orientadas a resolver problemas específicos de forma pragmática. En estos trabajos, el foco estuvo puesto en la automatización, el diseño de APIs, la exploración de herramientas y la operación de sistemas, más que en la construcción de productos comerciales completos.</p>
+                </div>
+
+                <!-- Proyecto: SEO Analyzer -->
+                <article class="caso">
+                    <header class="caso-header">
+                        <h3 class="caso-title">SEO Analyzer</h3>
+                        <p class="caso-subtitle">Proyecto experimental de análisis técnico y automatización</p>
+                    </header>
+
+                    <div class="caso-descripcion">
+                        <p>SEO Analyzer es un proyecto personal y experimental, actualmente en desarrollo, orientado a explorar la automatización de tareas habituales de análisis técnico y competitivo en SEO. El objetivo del proyecto es centralizar, en una única herramienta, procesos que suelen realizarse de manera manual o mediante múltiples servicios externos.</p>
+
+                        <p>El desarrollo se concibe como un entorno de prueba para:</p>
+                        <ul>
+                            <li>Análisis de resultados de búsqueda (SERP) mediante scraping y detección de features.</li>
+                            <li>Comparación de contenido frente a competidores, con criterios inspirados en herramientas como Surfer.</li>
+                            <li>Estimación básica de autoridad de dominio y análisis de backlinks.</li>
+                            <li>Evaluación de rendimiento web y métricas relacionadas con Core Web Vitals.</li>
+                            <li>Generación de sugerencias automáticas asistidas por IA.</li>
+                        </ul>
+
+                        <p>El proyecto se encuentra en evolución continua y cumple también una función de laboratorio técnico, tanto para probar enfoques de análisis como para trabajar sobre diseño de APIs y arquitectura de servicios.</p>
+                    </div>
+
+                    <div class="caso-detalle">
+                        <div class="caso-bloque">
+                            <h4>Stack principal</h4>
+                            <p class="stack-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Análisis SEO técnico</span>
+                                <span class="tag">APIs</span>
+                                <span class="tag">Automatización</span>
+                            </p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Repositorio</h4>
+                            <p><a href="https://github.com/juan351/seo-analyzer" target="_blank" rel="noopener noreferrer">github.com/juan351/seo-analyzer</a></p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto: API de Localidades -->
+                <article class="caso">
+                    <header class="caso-header">
+                        <h3 class="caso-title">API de Localidades Argentinas</h3>
+                        <p class="caso-subtitle">API simple para consumo de formularios y sistemas web</p>
+                    </header>
+
+                    <div class="caso-descripcion">
+                        <p>La API de Localidades Argentinas es una implementación sencilla orientada a resolver un problema operativo frecuente: la carga rápida y consistente de localidades de Argentina en formularios web, organizadas por provincia.</p>
+
+                        <p>El objetivo fue ofrecer un servicio liviano y reutilizable que permita:</p>
+                        <ul>
+                            <li>Consultar el listado de provincias con sus identificadores.</li>
+                            <li>Obtener las localidades correspondientes a cada provincia mediante un endpoint claro y predecible.</li>
+                        </ul>
+
+                        <p>La API fue pensada para ser consumida desde distintos sistemas y formularios, evitando la duplicación de datos y simplificando la gestión de listas extensas de localidades.</p>
+                    </div>
+
+                    <div class="caso-detalle">
+                        <div class="caso-bloque">
+                            <h4>Stack principal</h4>
+                            <p class="stack-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">Spring Framework</span>
+                                <span class="tag">Desarrollo de APIs</span>
+                                <span class="tag">Postman</span>
+                            </p>
+                        </div>
+
+                        <div class="caso-bloque">
+                            <h4>Endpoints</h4>
+                            <ul class="enlaces-proyecto">
+                                <li><a href="https://localidades.aimertek.ar" target="_blank" rel="noopener noreferrer">localidades.aimertek.ar</a></li>
+                                <li><a href="https://localidades.aimertek.ar/1" target="_blank" rel="noopener noreferrer">localidades.aimertek.ar/{id_provincia}</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Experiencia Operativa -->
+                <article class="caso caso-compacto">
+                    <header class="caso-header">
+                        <h3 class="caso-title">Operación técnica e infraestructura</h3>
+                        <p class="caso-subtitle">Experiencia complementaria</p>
+                    </header>
+
+                    <div class="caso-descripcion">
+                        <p>Además de los proyectos listados, cuento con experiencia en:</p>
+                        <ul>
+                            <li>Administración básica de servidores web.</li>
+                            <li>Implementación y uso de Matomo para analítica web.</li>
+                            <li>Implementación de Mautic para automatización y gestión de contactos.</li>
+                            <li>Configuración de poste.io como servidor de correo.</li>
+                            <li>Mantenimiento general de entornos web y servicios asociados.</li>
+                        </ul>
+                        <p>Esta experiencia permite acompañar proyectos no sólo en su fase de desarrollo, sino también en su operación cotidiana.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacto" class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contacto">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="https://github.com/juan351" target="_blank" rel="noopener noreferrer">
+                                GitHub
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://linkedin.com/in/juan-montivero" target="_blank" rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:montiverolp@yahoo.com">
+                                montiverolp@yahoo.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 Juan Pablo Montivero. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
